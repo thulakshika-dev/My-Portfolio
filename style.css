@@ -326,6 +326,23 @@ p {
     margin-top: 15px;
 }
 
+.project-card a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 22px;
+    background-color: #4b49ac;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.project-card a:hover {
+    background-color: #25245c;
+}
+
+
 /* Mobile responsive projects */
 @media (max-width: 768px) {
     .projects-container {
