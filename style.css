@@ -297,6 +297,14 @@ p {
     margin: auto;
 }
 
+.project-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
 .project-card {
     background-color: #f4f6fb;
     padding: 30px 20px;
